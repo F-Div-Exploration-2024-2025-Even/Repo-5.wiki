@@ -1,6 +1,4 @@
 # 🔹 Team Members 
-##New one 
-
 | Sl. No. | Name | Roll No. | USN | Email ID |
 |---------|------|---------|-----|----------|
 | 1 | *Arun* | 606 | 01FE24BCI106 | O1fe24bci106@kletech.ac.in |
