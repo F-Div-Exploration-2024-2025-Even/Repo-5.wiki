@@ -1,4 +1,4 @@
-## 🔹 Team Members  
+# 🔹 Team Members  
 
 | Sl. No. | Name | Roll No. | USN | Email ID |
 |---------|------|---------|-----|----------|
