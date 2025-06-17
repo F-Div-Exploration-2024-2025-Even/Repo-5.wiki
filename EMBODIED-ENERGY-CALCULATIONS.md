@@ -86,7 +86,7 @@
 
 </body>
 </html>
-# 9.1 Embodied Energy of the prototype using alternate materials
+# 9.2 Embodied Energy of the prototype using alternate materials
 <!DOCTYPE html>
 <html>
 <body>
