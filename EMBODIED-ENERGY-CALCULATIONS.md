@@ -1,29 +1,6 @@
-# 9.1 Embodied Energy of the prototype\
+# 9.1 Embodied Energy of the prototype
 <!DOCTYPE html>
 <html>
-<head>
-  <style>
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      font-family: Arial, sans-serif;
-    }
-    th, td {
-      border: 1px solid #999;
-      padding: 8px;
-      text-align: center;
-    }
-    th {
-      background-color: #f2f2f2;
-    }
-    caption {
-      caption-side: bottom;
-      text-align: left;
-      padding-top: 10px;
-      font-weight: bold;
-    }
-  </style>
-</head>
 <body>
 
 <table>
